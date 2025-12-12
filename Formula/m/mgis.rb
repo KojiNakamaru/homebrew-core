@@ -1,10 +1,9 @@
 class Mgis < Formula
   desc "Provide tools to handle MFront generic interface behaviours"
   homepage "https://thelfer.github.io/mgis/web/index.html"
-  url "https://github.com/thelfer/MFrontGenericInterfaceSupport/archive/refs/tags/MFrontGenericInterfaceSupport-3.0.tar.gz"
-  sha256 "dae915201fd20848b69745dabda1a334eb242d823af600825b8b010ddc597640"
+  url "https://github.com/thelfer/MFrontGenericInterfaceSupport/archive/refs/tags/MFrontGenericInterfaceSupport-3.0.2.tar.gz"
+  sha256 "189b53789d4e2af3a69970880f5b1e90ff596ad3a71109ace69b2026333a8641"
   license any_of: ["LGPL-3.0-only", "CECILL-1.0"]
-  revision 3
   head "https://github.com/thelfer/MFrontGenericInterfaceSupport.git", branch: "master"
 
   bottle do
