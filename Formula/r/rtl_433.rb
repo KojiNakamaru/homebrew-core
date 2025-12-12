@@ -1,20 +1,10 @@
 class Rtl433 < Formula
   desc "Program to decode radio transmissions from devices"
   homepage "https://github.com/merbanan/rtl_433"
+  url "https://github.com/merbanan/rtl_433/archive/refs/tags/25.12.tar.gz"
+  sha256 "d283ec7a41a02d398e8918b20b65df3bf684cf4478371830662004005dadcdd2"
   license "GPL-2.0-or-later"
   head "https://github.com/merbanan/rtl_433.git", branch: "master"
-
-  stable do
-    url "https://github.com/merbanan/rtl_433/archive/refs/tags/25.02.tar.gz"
-    sha256 "5a409ea10e6d3d7d4aa5ea91d2d6cc92ebb2d730eb229c7b37ade65458223432"
-
-    # Fix build with CMake 4.0+.
-    # Remove with `stable` block on next release.
-    patch do
-      url "https://github.com/merbanan/rtl_433/commit/42ac641452aa56afa04f7bad5a55f790ee639852.patch?full_index=1"
-      sha256 "7e93f6021b80a8e21e637f1be1f7239ca608887b69685781a2e5afcf38bb342d"
-    end
-  end
 
   bottle do
     sha256 cellar: :any,                 arm64_tahoe:   "9393179910f0f9f4fef924aadd7862b5ed72850d44dff3c4867b6da289fdd333"
